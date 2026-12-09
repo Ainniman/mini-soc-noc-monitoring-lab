@@ -1,0 +1,5 @@
+===== SOC LOG ANALYSIS =====
+IP Address: 192.168.1.105 | Failed Attempts: 5
+[HIGH] Critical login activity from 192.168.1.105!
+IP Address: 192.168.1.120 | Failed Attempts: 1
+[LOW] Normal failed login activity from 192.168.1.120.
